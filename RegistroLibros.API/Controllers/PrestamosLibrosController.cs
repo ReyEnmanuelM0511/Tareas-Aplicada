@@ -1,7 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using RegistroLibro.Services;
-using RegistroLibros.DATA.Models;
 using RegistroLibro.Service.Services;
+using RegistroLibros.DATA.Models;
 
 // For more information on enabling Web API for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
 
@@ -61,7 +60,7 @@ public class PrestamosController : ControllerBase
 
     // PUT: api/prestamos/5
     [HttpPut("{id}")]
-    public async Task<IActionResult> PutPrestamo(int id, PrestamoLibros prestamo)
+    public async Task<IActionResult> PutPrestamo(int id, PrestamoLibros prestamo, Libros libro, Estudiantes estudiante)
     {
         if (id != prestamo.PrestamoId)
         {
@@ -84,6 +83,7 @@ public class PrestamosController : ControllerBase
         {
             return BadRequest("No se pudo actualizar el préstamo. Comprueba que el libro exista y esté disponible.");
         }
+
 
         return NoContent();
     }

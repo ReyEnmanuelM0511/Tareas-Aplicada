@@ -13,6 +13,8 @@ builder.Services.AddDbContextFactory<Contexto>(options =>
     options.UseSqlServer(connectionString));
 
 builder.Services.AddScoped<EstudiantesServices>();
+builder.Services.AddScoped<PrestamosServices>();
+builder.Services.AddScoped<LibrosServices>();
 
 builder.Services.AddControllers()
     .AddJsonOptions(options =>
