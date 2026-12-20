@@ -19,7 +19,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<ProjectReference Include="..\RegistroLibros.Data\RegistroLibros.Data.csproj" />
+		<ProjectReference Include="..\RegistroLibros.DATA\RegistroLibros.DATA.csproj" />
 		<ProjectReference Include="..\RegistroLibro.Service\RegistroLibro.Service.csproj" />
 	</ItemGroup>
 
