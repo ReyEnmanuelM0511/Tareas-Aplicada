@@ -2,5 +2,5 @@
   <Project Path="RegistrodeLibros/RegistrodeLibros.csproj" />
   <Project Path="RegistroLibro.Service/RegistroLibro.Service.csproj" />
   <Project Path="RegistroLibros.API/RegistroLibros.API.csproj" />
-  <Project Path="RegistroLibros.DATA/RegistroLibros.DATA.csproj" DisplayName="RegistroLibros.DATA" />
+  <Project Path="RegistroLibros.Data/RegistroLibros.Data.csproj" DisplayName="RegistroLibros.DATA" />
 </Solution>
