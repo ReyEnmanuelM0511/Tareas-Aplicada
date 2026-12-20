@@ -4,7 +4,7 @@ using RegistroLibros.DATA.Context;
 using Microsoft.EntityFrameworkCore;
 using System.Linq.Expressions;
 
-namespace RegistroLibro.Services;
+namespace RegistroLibro.Service.Services;
 
 public class PrestamosServices(IDbContextFactory<Contexto> contextFactory) : IServiceResult<PrestamoLibros, int>
 {
@@ -22,7 +22,7 @@ public class PrestamosServices(IDbContextFactory<Contexto> contextFactory) : ISe
         }
     }
 
-    private async Task<bool> Existe(int prestamosId)
+    public async Task<bool> Existe(int prestamosId)
     {
         await using var contexto = await contextFactory.CreateDbContextAsync();
         return await contexto.Prestamos.AnyAsync(p => p.PrestamoId == prestamosId);
