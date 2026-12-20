@@ -60,7 +60,7 @@ public class PrestamosController : ControllerBase
 
     // PUT: api/prestamos/5
     [HttpPut("{id}")]
-    public async Task<IActionResult> PutPrestamo(int id, PrestamoLibros prestamo, Libros libro, Estudiantes estudiante)
+    public async Task<IActionResult> PutPrestamo(int id, PrestamoLibros prestamo)
     {
         if (id != prestamo.PrestamoId)
         {
