@@ -12,6 +12,9 @@ public class Estudiantes
     [Required(ErrorMessage = "El nombre es obligatorio.")]
     public string Nombres { get; set; } = null!;
 
+    [Range(1, int.MaxValue, ErrorMessage = "Ingrese una matricula valida")]
+    public int Matricula { get; set; }
+
     [Required(ErrorMessage = "La dirección es obligatoria.")]
     public string Direccion { get; set; } = null!;
 
