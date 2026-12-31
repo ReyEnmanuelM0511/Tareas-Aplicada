@@ -1,20 +1,20 @@
 using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 
 namespace RegistroLibros.DATA.Models;
 
 public class Libros
 {
     [Key]
-    public int LibroID { get; set;}
+    public int LibroID { get; set; }
 
-    [Required(ErrorMessage = "El campo de Titulo es Obligatorio")]
-    public string? Titulo { get; set; } = null!;
+    [Required]
+    public string? Titulo { get; set; }
 
-    [Required(ErrorMessage = "El campo de Autor es Requerido")]
-    public string? Autor { get; set; } = null!;
+    [Required]
+    public string? Autor { get; set; }
 
-    [Required(ErrorMessage ="El campo de AnoPublicacion es obligatorio")]
-    public int AnoPublicacion {get; set;}
+    public int AnoPublicacion { get; set; }
 
     public bool Disponible { get; set; } = true;
 

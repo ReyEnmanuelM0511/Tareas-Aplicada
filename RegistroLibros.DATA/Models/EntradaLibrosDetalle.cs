@@ -8,19 +8,16 @@ public class EntradaLibrosDetalle
     [Key]
     public int Id { get; set; }
 
-    [Range(1, int.MaxValue, ErrorMessage = "Ingrese un Id valido")]
+    [Range(1, int.MaxValue)]
     public int LibroId { get; set; }
 
-    [Range(1, int.MaxValue, ErrorMessage = "Ingrese un Id valido")]
+    [Range(1, int.MaxValue)]
     public int EntradaId { get; set; }
 
-    [Range(1, int.MaxValue, ErrorMessage = "Ingrese una Cantidad valido")]
+    [Range(1, int.MaxValue)]
     public int Cantidad { get; set; }
 
-    [ForeignKey("LibroID")]
     public virtual Libros Libro { get; set; } = null!;
 
-    [ForeignKey("EntradaId")]
-    [InverseProperty("EntradaLibrosDetalle")]
     public virtual EntradaLibros EntradaLibro { get; set; } = null!;
 }

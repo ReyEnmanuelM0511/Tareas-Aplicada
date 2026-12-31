@@ -23,8 +23,8 @@ public class PrestamoLibros
     public virtual ICollection<Devoluciones> Devoluciones { get; set; } = new List<Devoluciones>();
 
     [ForeignKey("EstudianteId")]
-    public virtual Estudiantes Estudiante { get; set; } = null!;
+    public virtual Estudiantes? Estudiante { get; set; }
 
     [ForeignKey("LibrosId")]
-    public virtual Libros Libro { get; set; } = null!;
+    public virtual Libros? Libro { get; set; }
 }

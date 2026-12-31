@@ -1,11 +1,7 @@
-@RegistroLibros.API_HostAddress = http://localhost:5128
+@RegistroLibros.API_HostAddress = https://localhost:53378
+@id = 1
 
-GET {{RegistroLibros.Api_HostAddress}}/openapi/v1.json
+### 1. Listar (200)
+GET {{RegistroLibros.API_HostAddress}}/api/Estudiantes
 Accept: application/json
 
-###
-
-GET {{RegistroLibros.Api_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###

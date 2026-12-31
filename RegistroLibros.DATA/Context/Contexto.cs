@@ -7,10 +7,6 @@ namespace RegistroLibros.DATA.Context;
 
 public partial class Contexto : DbContext
 {
-    public Contexto()
-    {
-    }
-
     public Contexto(DbContextOptions<Contexto> options)
         : base(options)
     {
